@@ -4,6 +4,39 @@
     <title>UniNote 法學筆記</title>
     <link>https://github.com/lixuankuo/UniNote-releases</link>
     <item>
+      <title>UniNote 0.7.0</title>
+      <pubDate>Tue, 01 Dec 2026 20:54:14 +0800</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>UniNote 0.7.0</h2>
+<h3>複習與考試</h3>
+<ul>
+<li>問答卡改成間隔複習：翻牌後選「忘了／模糊／記得」，系統安排下次出現時間；今日頁列出到期的卡片。可選張數與題型補充卡片，講義、筆記的選取文字也能做成卡片。</li>
+<li>新增筆記本測驗與錯題本：整理答錯、部分正確或標了疑惑的題目，可以只考錯題。</li>
+<li>新增申論練習：貼上題目、從考古題挑或讓 AI 出題，限時作答後逐項批改並附示範答案；引用的條號與字號會查證，查不到的標紅。</li>
+<li>新增課後補漏：對照逐字稿，列出老師講了、筆記沒記到的內容，預覽後可加進筆記。</li>
+<li>複習頁右欄改成課業問答（原本的複習提要移除），並新增筆記時間軸，點段落即可回聽當時的錄音。</li>
+</ul>
+<h3>教材與筆記</h3>
+<ul>
+<li>課程資料庫：除了法典，也能放參考文獻與考古題（考古題在申論裡管理），可匯入手機拍的圖片。</li>
+<li>掃描檔與圖片會在本機辨識文字，之後問答與搜尋都找得到。</li>
+<li>便利貼可以拖曳移動，位置會記住。</li>
+</ul>
+<h3>錄音與資料安全</h3>
+<ul>
+<li>新增整包備份與還原，可設定每週自動備份。</li>
+<li>沒有連到任何筆記的錄音會列在「錄音」頁最上面，可以試聽後接回筆記；筆記存檔失敗時會明確通知。</li>
+<li>回聽可調整速度（0.75～2 倍），也能略過空白。</li>
+</ul>
+<h3>AI</h3>
+<ul>
+<li>ChatGPT、Claude 與 Gemini 轉寫的模型清單更新，會自動換用同系列的新版；Claude 不再使用 Haiku。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/lixuankuo/UniNote-releases/releases/download/v0.7.0/UniNote-0.7.0.zip" sparkle:edSignature="g/CNbLudCN8KRcB4z7xMBtdGweB8QzqLZ1U7lJFH+HT7lyab2+JZJnVN8y+vge0QdcOV2gjZkYQsoAgiDW4yCw==" length="11035050" type="application/octet-stream"/>
+    </item>
+<item>
       <title>UniNote 0.6.8</title>
       <pubDate>Tue, 03 Nov 2026 12:43:22 +0800</pubDate>
       <sparkle:version>30</sparkle:version>
